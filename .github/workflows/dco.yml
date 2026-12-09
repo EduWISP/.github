@@ -12,11 +12,19 @@ jobs:
   dco:
     runs-on: ubuntu-latest
     steps:
+      # Le PR di Dependabot (bot di GitHub, non una persona) non possono firmare il DCO.
+      # Si riconoscono dall'autore della PR, che non si può falsificare.
+      # Dependabot PRs come from a GitHub bot, which cannot sign the DCO.
+      - name: PR di Dependabot
+        if: github.event.pull_request.user.login == 'dependabot[bot]'
+        run: echo "PR di Dependabot, DCO non richiesto / Dependabot PR, DCO not required."
       - uses: actions/checkout@v4
+        if: github.event.pull_request.user.login != 'dependabot[bot]'
         with:
           fetch-depth: 0
           ref: ${{ github.event.pull_request.head.sha }}
       - name: Verifica Signed-off-by
+        if: github.event.pull_request.user.login != 'dependabot[bot]'
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
           HEAD: ${{ github.event.pull_request.head.sha }}
