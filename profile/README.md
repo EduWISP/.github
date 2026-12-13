@@ -64,7 +64,7 @@ Ogni modulo ha un **proprio repository**, così che chiunque possa prenderne in 
 | 📱 App del genitore | [eduwisp-app-famiglia](https://github.com/EduWISP/eduwisp-app-famiglia) | alpha, in test chiuso su Google Play |
 | 🧒 Telefono e tablet del figlio | [eduwisp-family-android](https://github.com/EduWISP/eduwisp-family-android) | alpha, aggiornamenti firmati |
 | 💻 Computer del figlio | [eduwisp-family-desktop](https://github.com/EduWISP/eduwisp-family-desktop): Windows, Linux (Ubuntu/Debian GNOME), Mac | alpha (Mac in prova, non firmato da Apple) |
-| 💿 Installazione | [eduwisp-family-iso](https://github.com/EduWISP/eduwisp-family-iso) | alpha |
+| 💿 Installazione | [eduwisp-iso](https://github.com/EduWISP/eduwisp-iso): ISO unica, scelta dei componenti (Scuola/Famiglia/Proxy/Backup) | beta |
 
 ### 🚀 Installazione e infrastruttura (comuni)
 
